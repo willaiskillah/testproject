@@ -31,7 +31,7 @@ public class PlayerScript : MonoBehaviour
         {
             GameOver();
         }
-
+//bessiedo
         float timeElapsed = Time.time - startTime;
         if (timeElapsed > -1f)
         {
